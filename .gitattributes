@@ -1,0 +1,3 @@
+# Ironfield verifies the exact bytes of these release files.
+/game.json -text
+/assets/*.bin binary

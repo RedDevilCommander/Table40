@@ -2,24 +2,44 @@
 
 An unofficial virtual tabletop for Warhammer 40,000. Bring your own army or lead Space Marines against Tyranids in the tutorial.
 
+**[Download Table40 v1.1.0](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip)** · [Installation guide](#install-table40) · [First game](#try-your-first-squad)
+
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
 *To check range, point at a model, hold **Tab** and move the pointer to another model. Start on empty ground to measure freely.*
 
 ## Install Table40
 
-This is a guide with screenshots. To play, you’ll need **Ironfield desktop with Miniatures support** and a separate Table40 package containing `game.json` and its matching data file.
+You’ll need **Ironfield Desktop with Miniatures support**. These steps were tested with Windows RC4 (1.0.0-alpha.26), available through [Ironfield account downloads](https://playironfield.com/account.html#downloads) for accounts with access. The game includes 1,518 datasheets and 45 layouts. You can play the tutorial without a model library.
 
-1. Open **My Games → Import game → Open local file** and select `game.json`.
-2. Check that the preview says **Warhammer 40,000**, then select **Install game**.
-3. If prompted, open **Data and folder options → Choose data file**. Select the `.bin` or `.ifpack` file from the same release.
-4. Choose **Play with counters** to start immediately. If you already have a local model library, choose **Scan my computer** to use it.
+Choose one installation method. While this repository is private, sign in with a GitHub account that has access to it.
+
+### Download and play
+
+1. [Download Table40-v1.1.0.zip](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) and extract both files into one folder.
+2. In Ironfield, open **My Games → Import game → Open local file** and select `game.json`.
+3. Check that the preview says **Warhammer 40,000 · v1.1.0**, then select **Install game**.
+4. If prompted, open **Data and folder options → Choose data file** and select `Table40-v1.1.0.ifpack` from the extracted folder.
+
+### Install through GitHub
+
+Use this route to check for updates in Ironfield. Sign in to GitHub CLI on this computer with an account that can read this repository.
+
+1. Open **My Games → Import game → From GitHub**.
+2. Paste `https://github.com/RedDevilCommander/Table40` and tick **Private repository**.
+3. Select **Preview game**, check **Warhammer 40,000 · v1.1.0** and choose **Install game**. Ironfield downloads and verifies the matching data automatically.
+
+### Prepare your table
+
+Choose **Play with counters** to start immediately. To use your own miniatures, choose **Scan my computer**, review the matches and select **Save and play**.
 
 | When the data file is missing | When the table is ready |
 | --- | --- |
 | [![Prepare your table asks for a matching data file.](screenshots/data-file.png)](screenshots/data-file.png) | [![A verified table shows its datasheet and layout counts with a Play with counters button.](screenshots/table-setup.png)](screenshots/table-setup.png) |
 
-**Stuck on setup?** Scanning only finds models and maps. If you see **Choose data file**, select the file from step 3. Once the datasheet count appears, you can play even if the scan finds nothing.
+**Stuck on setup?** Scanning only finds models and maps. If the datasheet count is missing, use **Restore from GitHub** for a GitHub installation or **Choose data file** for the extracted `.ifpack`. Once the count appears, you can play even if the scan finds nothing.
+
+**Already installed?** Open **Manage** on the Warhammer 40,000 card. Use **Check via GitHub CLI** for a GitHub installation or **Open updated file** for a local copy. Keep using the original source for an existing game.
 
 ## Try your first squad
 
