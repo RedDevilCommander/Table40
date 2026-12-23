@@ -2,7 +2,7 @@
 
 An unofficial virtual tabletop for Warhammer 40,000. Bring your own army or lead Space Marines against Tyranids in the tutorial.
 
-**[Download Table40 v1.1.0](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip)** · [Installation guide](#install-table40) · [First game](#try-your-first-squad)
+**[Download Table40 v1.1.0](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip)** · [Installation guide](#install-table40) · [First game](#try-your-first-squad) · [Objective control preview](#objective-control-preview)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -82,3 +82,23 @@ Open **Armies → New army**. Paste your list and select **Review list**, or cho
 - **With a friend**, sign in and choose **Play Online → Host or join → Create private room**. Share the code with your opponent. They enter it under **Join with a code** and select **Join game**. Use the same game version and data on both devices.
 
 Choose your dispositions, then have the host select **Generate Mission & Layout** and pick a layout. Once both sides are ready, choose **Load Table**. Deploy your armies, press **P** and select **Start game** to roll for first turn.
+
+## Objective control preview
+
+**These controls require an upcoming Ironfield Miniatures player.** The current Table40 download is still v1.1.0. Reinstalling the game won't change the controls in an older client.
+
+| Read the floor | Right-click terrain |
+| --- | --- |
+| [![Two red models contribute four OC and one blue model contributes two OC to Objective 6.](screenshots/objective-control.png)](screenshots/objective-control.png) | [![Two sticky choices above the terrain with a separate padlock beside them.](screenshots/terrain-menu.png)](screenshots/terrain-menu.png) |
+
+Save your current session first. Download the [three-model example](examples/OC-example.json) using **Download raw file**, then choose **Session → Open session** at an offline table. Zoom in on the hall on the right. Turn on **Table Indicators → Objectives** if the numbers are hidden.
+
+Each model in this example contributes 2 Objective Control (OC). Move one red model off the objective to turn a 4–2 lead into a 2–2 tie. Move the other red model away and the floor shows 0–2. The totals disappear when the last model leaves. A question mark means a model's OC is unknown.
+
+Right-click the hall and choose **Make sticky for Blue** or **Make sticky for Red**. The marker records who controls the objective while the numbers keep showing what the models contribute. Right-click again to remove the marker. Use the padlock to move or rotate scenery.
+
+### Finding the table controls
+
+- Hover over a sidebar icon to read its description on the right. The five tools are Select, Table Indicators, Table Aids, Drawing and Advanced Aids.
+- Press **Shift+Space** for the whole table. Open **1v1** to choose a map.
+- At low camera angles, click the score badge to open the scorecard. Press **Esc** to return to play. Choose a primary mission and **Track primary actions** to find the counters.
