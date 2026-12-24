@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.3.2](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.2/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.3.3](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.3/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,7 +12,7 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.2**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.3**, then **Install game → Play**.
 
 For updates, open the three dots on the game card and choose **Check for updates**. To install offline instead, download the release asset **Table40.ironfield** and choose **Import game → Open local file**. Use the complete file as downloaded. It contains the approved game and rules data. Future local updates use the same file import method.
 
@@ -23,6 +23,10 @@ Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalo
 On **Prepare your game**, choose **Scan for models** and review the access request. Check the matches, then choose **Play game**. You can also **Choose folder** to select a library yourself or **Play with counters** to start immediately. Models are separate from the game download.
 
 [![Prepare your game with Scan for models highlighted beside the Cinder Ridge battle.](screenshots/prepare-your-game.png)](screenshots/prepare-your-game.png)
+
+**Remember your models** on Ironfield clients that support saved libraries (alpha.37 or later). Tick **Remember this model library** in the access request, then select **Play game**. Next time, Table40 checks the saved library and opens the lobby automatically. If your library moves or its index changes, you can reconnect it on the setup screen. Alpha.36 and earlier require a new scan or folder selection each time.
+
+In **Game settings → Model library**, you can scan again, choose a different folder or disconnect and forget the library. Choose **Show setup on next launch** to revisit import settings and rules updates.
 
 Use **Search rules updates** on the setup screen to check a unit or ability. The game includes 1,518 datasheets, 45 layouts and 1,669 searchable entries from the 9 December 2026 data revision. Gameplay and data are unchanged from 1.3.0.
 
