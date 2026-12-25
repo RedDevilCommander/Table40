@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.3.4](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.4/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.3.5](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.5/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,11 +12,17 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.4**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.5**, then **Install game → Play**.
 
 For updates, open the three dots on the game card and choose **Check for updates**. To install offline instead, download the release asset **Table40.ironfield** and choose **Import game → Open local file**. Use the complete file as downloaded. It contains the approved game and rules data. Future local updates use the same file import method.
 
 Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalone versions alpha.34 and alpha.35 show the default card. If you still use a legacy Miniatures client, keep the [1.1.0 ZIP](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) until you update Ironfield.
+
+## Movement and coherency in 1.3.5
+
+The movement distance stays beside the model you picked up. When a model exceeds its allowance, the number glows yellow and the largest excess in the group appears underneath. Reduced motion keeps the yellow warning steady.
+
+Leaders, their retinues and bodyguards now share the 2″ and 9″ coherency checks. Table40 reads attachment labels from army lists. If your list omits them, right-click the leader, expand **Unit coherency**, choose the bodyguard unit and select **Attach**. Use **Detach** to separate them again. Each unit keeps its own datasheet and weapons.
 
 ## Terrain in 1.3.4
 
