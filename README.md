@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.3.7](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.7/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.3.8](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.8/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,11 +12,25 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.7**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.8**, then **Install game → Play**.
 
-For updates, open the three dots on the game card and choose **Check for updates**. To install offline instead, download the release asset **Table40.ironfield** and choose **Import game → Open local file**. Use the complete file as downloaded. It contains the approved game and rules data. Future local updates use the same file import method.
+For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.3.8** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
+
+To install offline, download **Table40.ironfield** and choose **Import game → Open local file**. The file includes the approved game and rules data. For an existing local install, download **Table40.ironfield** and choose **Manage → Open updated file**. Both players should use the same release.
 
 Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalone versions alpha.34 and alpha.35 show the default card. If you still use a legacy Miniatures client, keep the [1.1.0 ZIP](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) until you update Ironfield.
+
+## Army builder, tutorials and model sharing in 1.3.8
+
+**Army builder** — Imported lists now separate specialist loadouts. For example, you can choose different miniatures for a Cadian vox-caster, meltagun and plasma gun. Matching recognises more names, including Chaos Cultists, and labels close matches as stand-ins.
+
+**Review models** — Missing models appear first in red. Amber marks stand-ins. Choose a loadout to browse up to 100 suggestions from your local collection, search by name or weapon, and preview a replacement. You can undo the change or keep the counter.
+
+**Tutorial** — Open **Play → Tutorial** for 20 Basic and 40 Advanced lessons. The searchable checklist saves your progress on this device. Use the gear to choose **Minimal** or **Advanced** in Table40 settings. Both modes include every lesson.
+
+**Private rooms** — **Share and download models** starts checked. Both players confirm their choice with **Use army**. If both agree, Table40 exchanges missing visuals for the selected armies. Only share models you have permission to share. Either player can stop or restart sharing in **Match setup** without rejoining.
+
+A direct connection can reveal your IP address to your opponent. For relay-only play, turn sharing off before choosing your army and leave **Use direct play even without model sharing** off. Stopping sharing leaves an existing direct game connection open.
 
 ## Dice tray and unit coherency in 1.3.7
 
@@ -66,13 +80,13 @@ Keep your previous client and export any armies or progress you need before swit
 
 ## Try your first squad
 
-On the **Play** screen, choose **Tutorial → Import list**. The sample list includes nine Marines. Table40 matches each one to your local collection and uses a counter for any missing model.
+On the **Play** screen, choose **Tutorial → Start Basic → Import list**. The sample list includes nine Marines. Table40 matches each one to your local collection and uses a counter for any missing model.
 
 | With counters | With matching miniatures |
 | --- | --- |
 | [![Blue counters represent the sample squad on the sand.](screenshots/tutorial-counters.jpg)](screenshots/tutorial-counters.jpg) | [![The same squad appears as miniatures with all nine models matched.](screenshots/tutorial-miniatures.jpg)](screenshots/tutorial-miniatures.jpg) |
 
-Use **Jump to** in the tutorial to practise any of these actions. Select a screenshot for a closer look.
+Use the **Feature checklist** in the tutorial to practise any of these actions. Select a screenshot for a closer look.
 
 | Unload a squad | Show an aura |
 | --- | --- |
@@ -92,7 +106,7 @@ Press **R** on an empty tray to roll six dice. Use the **+** buttons to add more
 
 ## Bring your own army
 
-Open **Armies → New army**. Paste your list and select **Review list**, or choose **Open file** for a `.ros` or `.rosz` roster. Under **Validate model selections**, you can keep the recommended miniature or pick a different model for each loadout. Select **Save army** when you’re done.
+Open **Armies → New army**. Paste your list and select **Review list**, or choose **Open file** for a `.ros` or `.rosz` roster. Choose **Review models** to see missing miniatures first, or **Step through** to check each loadout in order. Keep the recommendation or choose a different miniature. Select **Save army** when you’re done.
 
 [![The army builder shows three Tempestor Prime options with Alternative 1 selected and saved on this device.](screenshots/model-choices.jpg)](screenshots/model-choices.jpg)
 
