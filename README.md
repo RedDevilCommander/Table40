@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.3.6](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.6/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.3.7](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.7/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,11 +12,19 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.6**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.7**, then **Install game → Play**.
 
 For updates, open the three dots on the game card and choose **Check for updates**. To install offline instead, download the release asset **Table40.ironfield** and choose **Import game → Open local file**. Use the complete file as downloaded. It contains the approved game and rules data. Future local updates use the same file import method.
 
 Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalone versions alpha.34 and alpha.35 show the default card. If you still use a legacy Miniatures client, keep the [1.1.0 ZIP](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) until you update Ironfield.
+
+## Dice tray and unit coherency in 1.3.7
+
+**Dice tray** — Select a unit and adjust wounds with the tray in either **Screen bottom** or **Snap to board**. On short screens, scroll the selection bar sideways for more tools. Selecting another model brings the wound controls back into view.
+
+**Unit coherency** — To split a squad such as Kommandos, drag-select the squad, right-click one of its models and switch **Unit coherency** off. This hides the 2″ and 9″ warnings for the whole unit and keeps your selection. Switch it back on to check distances again. The squad stays together on the roster.
+
+Under **Game settings → Gameplay → Battlefield**, turn **Unit coherency** off to hide all coherency warnings on this device. Turning it back on restores each unit’s saved choice.
 
 ## Terrain drops and miniature choices in 1.3.6
 
@@ -30,7 +38,7 @@ The scoreboard no longer shows linked model and counter totals. If a local minia
 
 The movement distance stays beside the model you picked up. When a model exceeds its allowance, the number glows yellow and the largest excess in the group appears underneath. Reduced motion keeps the yellow warning steady.
 
-Leaders, their retinues and bodyguards now share the 2″ and 9″ coherency checks. Table40 reads attachment labels from army lists. If your list omits them, right-click the leader, expand **Unit coherency**, choose the bodyguard unit and select **Attach**. Use **Detach** to separate them again. Each unit keeps its own datasheet and weapons.
+Leaders, their retinues and bodyguards now share the 2″ and 9″ coherency checks. Table40 reads attachment labels from army lists. If your list omits them, right-click the leader, expand **Unit attachments**, choose the bodyguard unit and select **Attach**. Use **Detach** to separate them again. Each unit keeps its own datasheet and weapons.
 
 ## Terrain in 1.3.4
 
