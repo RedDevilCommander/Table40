@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.3.9](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.9/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.3.10](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.10/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,13 +12,23 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.9**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.10**, then **Install game → Play**.
 
-For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.3.9** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
+For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.3.10** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
 
 To install offline, download **Table40.ironfield** and choose **Import game → Open local file**. The file includes the approved game and rules data. For an existing local install, download **Table40.ironfield** and choose **Manage → Open updated file**. Both players should use the same release.
 
 Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalone versions alpha.34 and alpha.35 show the default card. If you still use a legacy Miniatures client, keep the [1.1.0 ZIP](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) until you update Ironfield.
+
+## Local model collections in 1.3.10
+
+You can now import painted miniatures and an optional army from a local Table40 collection. Get the collection JSON and its matching model files from the creator. The game download includes the importer. Model files are supplied separately.
+
+1. **Link your library.** If you already use local models, add the supplied OBJ files to `Models` and textures to `Images`. Keep the existing index and avoid overwriting files. Relink the library after adding files. For a self-contained collection, choose the parent folder containing `Workshop`, `Models` and `Images`.
+2. **Review the file.** In **Armies → Model collections**, choose **Choose JSON file** or **Review linked file**. Table40 checks each local file and shows the miniatures. You can open an included army as a draft or use the list alone with counters.
+3. **Choose your models.** Import the collection, open an army and go to **Review models → All models**. Pick your collection, select a miniature for each loadout, then choose **Done → Save army**. Your previous matches stay in place until you change them.
+
+A regular army list still opens from **Armies → Import file** or **Open file** in Army Builder. The supported formats are TXT, ROS, ROSZ and exported Army Builder JSON. Use **Model collections** to update or remove a collection. Removing it leaves your files and saved armies in place.
 
 ## Models and squads in 1.3.9
 
