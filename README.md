@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.3.10](https://github.com/RedDevilCommander/Table40/releases/download/v1.3.10/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.4.0](https://github.com/RedDevilCommander/Table40/releases/download/v1.4.0/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,13 +12,25 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.3.10**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.4.0**, then **Install game → Play**.
 
-For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.3.10** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
+For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.4.0** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
 
 To install offline, download **Table40.ironfield** and choose **Import game → Open local file**. The file includes the approved game and rules data. For an existing local install, download **Table40.ironfield** and choose **Manage → Open updated file**. Both players should use the same release.
 
 Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalone versions alpha.34 and alpha.35 show the default card. If you still use a legacy Miniatures client, keep the [1.1.0 ZIP](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) until you update Ironfield.
+
+## New in 1.4.0
+
+Open **Update log** on the main menu for eight screenshots and step-by-step examples. Click a screenshot to enlarge it. The guide works offline.
+
+- **Show weapons** adds attack dice for the selected models and loadouts. Variable attacks such as D6+3 resolve automatically. You roll the attack dice yourself. Reopen the panel to clear the check marks.
+- **Model Library** lets you browse and rotate miniatures, check bases and stand-ins, and save one model or a collection from a local .t40models file. Model files come separately. Your existing army choices stay in place.
+- **Mission scoring** includes 25 primary and 18 secondary reference cards. Press **P** or choose **Show mission scoring**. These are scoring summaries, with secondary references for the Defender. Enlarge the scoreboard or switch on Stream mode in **Game settings → Camera & table**.
+- **Table controls** now show your bindings and illustrated examples. Open **Controls** or press **?**. Tap **Shift** mid-drag to measure another leg. Hover a model and press **F** to flip it.
+- **Dice and turns** include combined Sustained and Lethal Hits, more visible opponent dice and a command point for each side when automatic CP is enabled.
+- **Armies and terrain** gain bearer-specific enhancement highlights, base and hull resizing, corrected Beserk launcher bases, clearer wound and coherency indicators, and draggable squad statuses. Start a new layout to see corrected ruin walls. Use **Table Aids → Dense terrain** to highlight known Dense sections.
+- **Private rooms** refresh compatible map choices when plans change. The account menu now contains your profile, match history, replays and backups.
 
 ## Local model collections in 1.3.10
 
@@ -32,7 +44,7 @@ A regular army list still opens from **Armies → Import file** or **Open file**
 
 ## Models and squads in 1.3.9
 
-Open **Update log** next to **Profile** on the main menu for short notes on this release and the previous two, even offline.
+Open **Update log** next to **Model Library** on the main menu for short notes on this release and the previous two, even offline.
 
 - **Sync models mid-game.** In a private match, open **Armies → Sync models** to retry missing miniatures. Both players must agree before sharing new models outside the original selection.
 - **Name a miniature.** Right-click it and choose **Edit model** to give it a name or restore the original. Its datasheet and stats stay the same.
