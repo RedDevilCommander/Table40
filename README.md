@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.4.0](https://github.com/RedDevilCommander/Table40/releases/download/v1.4.0/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.4.1](https://github.com/RedDevilCommander/Table40/releases/download/v1.4.1/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,13 +12,25 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.4.0**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.4.1**, then **Install game → Play**.
 
-For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.4.0** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
+For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.4.1** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
 
 To install offline, download **Table40.ironfield** and choose **Import game → Open local file**. The file includes the approved game and rules data. For an existing local install, download **Table40.ironfield** and choose **Manage → Open updated file**. Both players should use the same release.
 
 Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalone versions alpha.34 and alpha.35 show the default card. If you still use a legacy Miniatures client, keep the [1.1.0 ZIP](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) until you update Ironfield.
+
+## New in 1.4.1
+
+Open **Update log → v1.4.1** in Table40 for eight illustrated examples, including the replay settings. Select a picture to enlarge it. The guide works offline.
+
+- **Replays** — In **Play → Load replay** or **Ironfield account → Replays**, choose **Manage** beside a match to rename it, star it or add a private note. Search by name or select **Favourites**. Deletion requires confirmation and is unavailable for the active recording. Separate replay files in Documents are kept.
+- **Replay settings** — During a game, open **Game settings → Replays → Match replays**. You can also check recording and checkpoint settings here. The new management controls use Ironfield **alpha.43** or later. Earlier clients keep their existing replay controls.
+- **Miracle Dice** — With a Sisters of Battle army, open **Armies → Miracle Dice**. Roll to gain a die or adjust a face with **+** and **−**. Click a die or drag it to **Spend here** to spend its exact value.
+- **Transports** — Open the passenger list and use **Unload** beside a single model. Squad and **Unload all** options remain available.
+- **Status effects** — Open the arrow beside a manual effect such as Battle shock and choose **Remove effect**. Other effects on the unit stay in place.
+- **Model loading** — Keep playing as reinforcements load. Small notices show each player’s progress and offer recovery options if a miniature can’t load.
+- **Ruins** — Metal panels and striped edges distinguish upper floors from the ground plate. Press **2** to hide them and **1** to show them with the default controls.
 
 ## New in 1.4.0
 
