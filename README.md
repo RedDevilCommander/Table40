@@ -115,6 +115,8 @@ On **Prepare your game**, choose **Scan for models** and review the access reque
 
 In **Game settings → Model library**, you can scan again, choose a different folder or disconnect and forget the library. Choose **Show setup on next launch** to revisit import settings and rules updates.
 
+**Still missing miniatures?** Table40 reads OBJ models. It can’t read Unity AssetBundles (`.unity3d`) yet, so models stored only in that format need a counter or a stand-in. For OBJ models, load the miniatures once in the app they came from with mod caching enabled, then choose **Scan for models** again. To pick a stand-in, open your army and choose **Review models**.
+
 Use **Search rules updates** on the setup screen to check a unit or ability. The game includes 1,518 datasheets, 45 event layouts and 1,669 searchable entries from the 9 December 2026 data revision.
 
 For a local match choose **Play Offline**, choose both armies, select **Generate Mission & Layout** and ready both sides. Both players need the same edition to play together. Keep your profile and replay exports private.
