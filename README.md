@@ -2,7 +2,7 @@
 
 An unofficial tabletop for Warhammer 40,000. Start with the guided battle or bring your own army.
 
-**[Download Table40 1.4.1](https://github.com/RedDevilCommander/Table40/releases/download/v1.4.1/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
+**[Download Table40 1.4.2](https://github.com/RedDevilCommander/Table40/releases/download/v1.4.2/Table40.ironfield)** · [Get Ironfield](https://playironfield.com/account.html#downloads) · [First game](#try-your-first-squad)
 
 [![A Space Marine squad and Impulsor face a Hive Tyrant across a desert battlefield. The ruler shows a gap of 10.4 inches.](screenshots/battlefield.jpg)](screenshots/battlefield.jpg)
 
@@ -12,13 +12,37 @@ Use the latest [Ironfield desktop client](https://playironfield.com/account.html
 
 1. In **My Games** choose **Import game → From GitHub**.
 2. Paste `https://github.com/RedDevilCommander/Table40` and leave **Private repository** unchecked.
-3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.4.1**, then **Install game → Play**.
+3. Choose **Preview game**. Check for **Warhammer 40,000 · 1.4.2**, then **Install game → Play**.
 
-For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.4.1** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
+For GitHub installs, restart Ironfield and open **My Games** while online. Ironfield checks automatically. Choose **Update · v1.4.2** on the game card, review the update and confirm installation. You can also open the card menu and choose **Check for updates**.
 
 To install offline, download **Table40.ironfield** and choose **Import game → Open local file**. The file includes the approved game and rules data. For an existing local install, download **Table40.ironfield** and choose **Manage → Open updated file**. Both players should use the same release.
 
 Ironfield alpha.36 and later show the Cinder Ridge artwork in My Games. Standalone versions alpha.34 and alpha.35 show the default card. If you still use a legacy Miniatures client, keep the [1.1.0 ZIP](https://github.com/RedDevilCommander/Table40/releases/download/v1.1.0/Table40-v1.1.0.zip) until you update Ironfield.
+
+## New in 1.4.2
+
+Open **Update log → v1.4.2** in Table40 for nine illustrated examples. Select a picture to enlarge it. The guide works offline.
+
+### Added
+
+- **ForceOrg models** — In **Model Library → Link bundles**, choose your local Assetbundles folder or individual .unity3d files to use supported models such as Angron.
+- **Rotate in place** — Hover over a model and tap **Q** or **E** to turn it 15°. Hold to keep turning. Change the keys in **Game settings → Keyboard & mouse**.
+- **Mission actions** — Right-click eligible terrain or objectives to place or remove markers such as Death Trap. Scoring stays manual.
+- **Terrain styles** — Import fitted Tideglass, Lantern Fen, Sunfall or Switchyard 09 sets in **Camera & table**. Only your view changes. You can switch back to Original.
+
+### Improvements
+
+- **Multiplayer** — Choose movement preview quality in **Game settings → Network**. Automatic adapts to the connection. Final moves and dice results take priority.
+- **Private rooms** — Play Online opens on **Host or join**. A new room offers to copy its code. Use **Copy code** to retry or select it manually. Find or watch is disabled.
+- **Mission Orders** — All 18 secondaries have clearer map labels. The orders panel stays below CP and VP, including with an enlarged scoreboard.
+
+### Fixes
+
+- **Wyches** — Reimport your list to separate the Hekatrix, regular Wyches and models with gladiatorial weapons. Paste, TXT, ROS and ROSZ are supported.
+- **Terrain drops** — With Hover while dragging models and Lift over obstacles on, lifted models can settle on terrain even when dice physics is off.
+
+Model bundles and fitted terrain sets are separate. Link bundles again when you reopen the game. Your saved armies and the other player’s terrain appearance stay unchanged.
 
 ## New in 1.4.1
 
